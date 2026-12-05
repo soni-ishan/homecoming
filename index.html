@@ -96,7 +96,7 @@ const IST='Asia/Kolkata';
 const MIN=6e4,HR=36e5;
 const now=()=>window.__now?new Date(window.__now):new Date();
 const fmt=(d,tz,o)=>new Intl.DateTimeFormat('en-GB',{timeZone:tz,...o}).format(d);
-const hm=(d,tz=IST)=>fmt(d,tz,{hour:'2-digit',minute:'2-digit',hour12:false});
+const hm=(d,tz=IST)=>new Intl.DateTimeFormat('en-US',{timeZone:tz,hour:'numeric',minute:'2-digit',hour12:true}).format(d);
 const day=(d,tz=IST)=>fmt(d,tz,{weekday:'short',day:'numeric',month:'short'});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const city=c=>AIRPORTS[c].city;
