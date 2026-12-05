@@ -65,8 +65,6 @@ li.past{opacity:.6}
 .links a:hover{background:var(--teal);color:#fff}
 .empty{padding:22px clamp(16px,3vw,28px);color:var(--mute)}
 .empty b{display:block;color:var(--ink);font:700 24px/1.2 "Barlow Semi Condensed",sans-serif;margin-bottom:4px}
-footer{color:var(--mute);font-size:14px}
-footer p{margin:0 0 6px}
 @media(prefers-reduced-motion:no-preference){.stop.here .dot{animation:pulse 2s ease-in-out infinite}}
 @keyframes pulse{50%{box-shadow:0 0 0 11px color-mix(in srgb,var(--gold) 0%,transparent)}}
 @media(max-width:600px){.clock{text-align:left}.t{font-size:24px}li{gap:2px 12px}.top{padding-top:18px}}
@@ -78,10 +76,6 @@ footer p{margin:0 0 6px}
   <div class="clock"><b id="clk">--:--</b><span id="clkd">India time now</span></div>
 </div></header>
 <main class="band"><div class="wrap" id="trips"></div></main>
-<footer class="band" style="padding-top:0"><div class="wrap">
-  <p>Times are the airlines' published schedules, checked on 4 December. The plane's spot on the line is worked out from those times, not live radar.</p>
-  <p>For delays or the plane's real position, tap <b>Track live</b> next to a flight.</p>
-</div></footer>
 <script>
 {
 const AIRPORTS={
